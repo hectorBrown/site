@@ -1,6 +1,6 @@
 baseURL = "https://hectorbrown.com/"
 theme = "risotto"
-title = "hex"
+title = "hector"
 locale = "en"
 DefaultContentLanguage = "en"
 enableInlineShortcodes = true
