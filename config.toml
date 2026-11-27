@@ -1,4 +1,4 @@
-baseURL = "https://hexn.live/"
+baseURL = "https://hectorbrown.com/"
 theme = "risotto"
 title = "hex"
 locale = "en"
@@ -33,7 +33,7 @@ description = "Hi. I'm a recent Physics graduate seeking employment in London. I
 
 [params.author]
 name = "Hector Brown"
-email = "hectorjbrown@protonmail.com"
+email = "me@hectorbrown.com"
 
 
 # Sidebar: social links
@@ -49,7 +49,7 @@ url = "https://github.com/hectorBrown/"
 [[params.socialLinks]]
 icon = "fa-solid fa-envelope"
 title = "Email"
-url = "mailto:hectorjbrown@protonmail.com"
+url = "mailto:me@hectorbrown.com"
 
 [[params.socialLinks]]
 icon = "fa-brands fa-stack-overflow"
