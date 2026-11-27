@@ -95,6 +95,13 @@ done on the parent directory.
 
 ## The state machine
 
+The crown jewel of the project, and the jumping off point that started it all. I
+wanted to audit my own pay, and started with an excel spreadsheet, like anyone
+would, before realising that the cascading, conditional, and conflicting rules
+of the Australian Modern Awards system made that, [while
+possible](https://www.microsoft.com/en-us/research/blog/lambda-the-ultimatae-excel-worksheet-function/),
+impractical.
+
 ### Events
 
 ### Paystubs as a slice
