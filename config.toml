@@ -51,10 +51,10 @@ icon = "fa-solid fa-envelope"
 title = "Email"
 url = "mailto:me@hectorbrown.com"
 
-[[params.socialLinks]]
-icon = "fa-brands fa-stack-overflow"
-title = "Stack Overflow"
-url = "https://stackoverflow.com/users/2984708/hex"
+#[[params.socialLinks]]
+#icon = "fa-brands fa-stack-overflow"
+#title = "Stack Overflow"
+#url = "https://stackoverflow.com/users/2984708/hex"
 
 #[[params.socialLinks]]
 #icon = "fa-brands fa-paypal"
